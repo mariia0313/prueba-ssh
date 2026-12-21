@@ -1,1 +1,3 @@
 Tecnologías usadas...
+## Control de versiones
+Este proyecto se gestiona mediante Giy y Github
